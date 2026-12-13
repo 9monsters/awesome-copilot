@@ -1,0 +1,30 @@
+skills/go-code-review/references/go-patterns.md
+  s_5984be48b090b5::t_eb20acd8f08659 1-108
+skills/go-code-review/references/review-checklist.md
+  s_5984be48b090b5::t_eb20acd8f08659 1-72
+docs/README.skills.md
+  s_5984be48b090b5::t_8c3ff1f0eba213 242
+skills/go-code-review/SKILL.md
+  s_5984be48b090b5::t_d9aca7fe8df143 1-7,9-11,13,16-17,21,23,27,31,33,38,40,48,50,52,54,58,77
+  s_5984be48b090b5::t_eb20acd8f08659 8,12,14-15,18-20,22,24-26,28-30,32,34-37,39,41-47,49,51,53,55-57,59-76,78
+skills/go-code-review/scripts/go_review_preflight.py
+  s_5984be48b090b5::t_eb20acd8f08659 1-159
+skills/go-code-review/references/go-programming-patterns.md
+  s_5984be48b090b5::t_eb20acd8f08659 1-91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c15897df113f7e35b50e711cf1bfb39b69e3754f",
+  "prompts": {},
+  "sessions": {
+    "s_5984be48b090b5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26ab0-671d-7d51-935c-1950af06c20b",
+        "model": "glm-5.3"
+      },
+      "human_author": "Wang Jia <wangjia_1919@163.com>"
+    }
+  }
+}
